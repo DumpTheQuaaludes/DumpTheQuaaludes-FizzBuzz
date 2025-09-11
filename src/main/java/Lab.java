@@ -15,6 +15,17 @@ public class Lab {
      * divisible by both, return 'FizzBuzz'. If none of these are true, return a blank string "".
      */
     public String FizzBuzzGen(int n){
-        return "";
+        String value = "";
+        if(n % 3 == 0)
+        {
+            value = value + "Fizz";
+        }
+
+        if(n % 5 == 0)
+        {
+            value = value + "Buzz";
+        }
+
+        return value;
     }
 }
